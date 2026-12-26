@@ -1,6 +1,6 @@
 {
   "name": "vibecore",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "An agent-first Angular starter kit for an educational companion portal: interactive demos, a glossary, a timeline and didactic article pages, plus the standards, safety model and skills an AI coding agent needs to work in the repo.",
   "license": "MIT AND CC-BY-4.0",
   "repository": {
@@ -60,14 +60,14 @@
   },
   "dependencies": {
     "@angular/cdk": "^22.2.1",
-    "@angular/common": "^22.2.1",
-    "@angular/compiler": "^22.2.1",
-    "@angular/core": "^22.2.1",
-    "@angular/forms": "^22.2.1",
-    "@angular/platform-browser": "^22.2.1",
-    "@angular/platform-server": "^22.2.1",
-    "@angular/router": "^22.2.1",
-    "@angular/ssr": "^22.2.1",
+    "@angular/common": "^22.3.4",
+    "@angular/compiler": "^22.3.4",
+    "@angular/core": "^22.3.4",
+    "@angular/forms": "^22.3.4",
+    "@angular/platform-browser": "^22.3.4",
+    "@angular/platform-server": "^22.3.4",
+    "@angular/router": "^22.3.4",
+    "@angular/ssr": "^22.3.2",
     "@fontsource/andika": "^5.3.0",
     "@fontsource/archivo": "^5.3.0",
     "@fontsource/archivo-black": "^5.3.0",
@@ -100,9 +100,9 @@
     "shell-quote": "^1.12.0"
   },
   "devDependencies": {
-    "@angular/build": "^22.2.1",
-    "@angular/cli": "^22.2.1",
-    "@angular/compiler-cli": "^22.2.1",
+    "@angular/build": "^22.3.2",
+    "@angular/cli": "^22.3.2",
+    "@angular/compiler-cli": "^22.3.4",
     "@types/cytoscape": "^3.31.0",
     "@types/cytoscape-fcose": "^2.2.5",
     "@types/node": "^24.10.1",

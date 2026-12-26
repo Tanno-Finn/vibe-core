@@ -11,6 +11,31 @@ user-facing summary that begins at the first release.
 
 ## [Unreleased]
 
+## [1.0.3] — 2026-12-26
+
+Security updates of the dependencies, nothing else.
+
+### Security
+
+- **All critical and high advisories that `npm audit` reports on the release date are fixed.**
+  The most important one is in `vite`, the development server behind `npm start`: when it is
+  reachable from the network (`npm run start:codespaces` starts it that way), others could run
+  code on the machine. Fixed with `vite` 8.3.8, which comes with Angular 22.3.
+- **Also fixed:** `cross-spawn` 7.1.2 (critical, Windows, tooling only), `zod` 4.6.7, `parse5`
+  8.1.1, `domutils` 4.1.2, `css-what` 8.1.0, `undici` 7.30.5, `ws` 8.23.4,
+  `@modelcontextprotocol/server` 2.4.0, `vitest` 4.1.12, `fast-uri` 3.1.9 and `semver` 7.8.6.
+- **Two moderate findings remain** in `npm audit`: `glob` 13 and the `minimatch` 10 it uses. They
+  are fixed only from `glob` 14.0.6 on, a new major version. The kit uses `glob` in one build
+  script, with fixed patterns from the repository, so nothing from outside reaches it.
+- **Updated along the way:** Angular 22.3.4 (build tools, CLI and SSR 22.3.2), puppeteer 25.19.0,
+  typescript-eslint 8.77.0 and angular-eslint 22.9.0. No direct dependency moved to a new major
+  version, and no new `overrides` entry was needed.
+
+### Upgrading
+
+- Puppeteer 25.19 uses a newer Chrome. If the PDF, screenshot or accessibility tools report a
+  missing browser after updating, run `npx puppeteer browsers install chrome` once.
+
 ## [1.0.2] — 2026-10-06
 
 Security updates of the dependencies, a pre-approved list of routine commands for Claude
@@ -230,7 +255,8 @@ reads and follows when it works on the portal with you. Checked for this release
   started, your first agent session, deploying, making the kit yours, adding a page, a
   source, a language or a backend, and the decision records behind the architecture.
 
-[Unreleased]: https://github.com/Tanno-Finn/vibe-core/compare/v1.0.2...HEAD
+[Unreleased]: https://github.com/Tanno-Finn/vibe-core/compare/v1.0.3...HEAD
+[1.0.3]: https://github.com/Tanno-Finn/vibe-core/compare/v1.0.2...v1.0.3
 [1.0.2]: https://github.com/Tanno-Finn/vibe-core/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/Tanno-Finn/vibe-core/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/Tanno-Finn/vibe-core/releases/tag/v1.0.0
